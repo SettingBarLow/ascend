@@ -7,8 +7,8 @@ https://tiredsalesforceconsultant.wordpress.com/2026/10/01/downloading-and-uploa
 
 
 Files in this repo and their associated blog post that walks through what they do:
-* Set Contact Preferences in ascend.zip: Set Contact Preferences in ascend 
-https://tiredsalesforceconsultant.wordpress.com/?p=143
+* Set Contact Preferences in ascend.zip: Set Contact Preferences in ascend
+  https://tiredsalesforceconsultant.wordpress.com/?p=143
 * Set Constituent and Account Owner to PRM.zip: Set Constituent/Organization/Household Owner to PRM in ascend
 https://tiredsalesforceconsultant.wordpress.com/2026/10/04/set-constituent-organization-household-owner-to-prm-in-ascend/
 * Set Opportunity Owner to PRM at Creation.zip: Setting Opportunity Owner as PRM in ascend
