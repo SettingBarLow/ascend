@@ -13,3 +13,5 @@ https://tiredsalesforceconsultant.wordpress.com/2026/10/04/set-constituent-organ
 https://tiredsalesforceconsultant.wordpress.com/2026/10/04/setting-opportunity-owner-as-prm-in-ascend/
 * Set Session Operator to User in Creation Screen.zip: Set Session Operator to User in ascend
 https://tiredsalesforceconsultant.wordpress.com/2026/10/05/set-session-operator-to-user-in-ascend/
+* Constituent Service Indicator Values Set Contact Preferences.zip: Set Contact Preferences in ascend
+https://tiredsalesforceconsultant.wordpress.com/2026/12/27/set-contact-preferences-in-ascend/
